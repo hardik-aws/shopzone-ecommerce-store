@@ -1,0 +1,3 @@
+image: shopzone-cart
+port: 8002
+replicas: 1

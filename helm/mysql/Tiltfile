@@ -1,0 +1,2 @@
+k8s_yaml(helm('.'))
+k8s_resource('mysql', port_forwards=3306)

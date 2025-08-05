@@ -1,0 +1,3 @@
+image: shopzone-users
+port: 8004
+replicas: 1

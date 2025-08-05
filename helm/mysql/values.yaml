@@ -1,0 +1,9 @@
+image: mysql:8.0
+port: 3306
+replicas: 1
+rootPassword: rootpassword
+databases:
+  - products_db
+  - cart_db
+  - orders_db
+  - users_db

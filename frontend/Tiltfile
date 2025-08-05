@@ -1,0 +1,9 @@
+docker_build('shopzone-frontend', '.', 
+    dockerfile='./Dockerfile',
+    live_update=[
+        sync('./src', '/app/src'),
+        sync('./public', '/app/public'),
+    ]
+)
+k8s_yaml(helm('./helm'))
+k8s_resource('frontend', port_forwards=8080)
